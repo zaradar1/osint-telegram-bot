@@ -1,0 +1,6 @@
+osint_data/
+__pycache__/
+.env
+*.log
+*.pyc
+*.json
